@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# One NSE symbol per line. Used by `scan` and `today` when you don't list tickers.
+# A deliberately mixed set: index, steady compounders, cyclicals, a laggard.
+^NSEI
+RELIANCE
+HDFCBANK
+TCS
+INFY
+ITC
+SBIN
+TATASTEEL
+HINDUNILVR
+BHARTIARTL
